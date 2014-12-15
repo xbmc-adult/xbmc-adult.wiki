@@ -1,5 +1,5 @@
 # Guidelines for developers and contributors
-In general if you want new sites added please submit them as additions to the videodevil plugin. Create a new issue and attach the patch to the issue report.
+In general if you want new sites added please submit them as additions to the videodevil plugin and send a pull request.
 
 Only create a new plugin if there is a good reason why it can't be added to videodevil.
 
