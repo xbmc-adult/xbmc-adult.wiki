@@ -1,4 +1,4 @@
-XBMC Add-ons for Adults. Includes adult movie scrapers!
+XBMC / Kodi Add-ons for Adults. Includes adult movie scrapers!
 
 You may only view this repository and the add-ons it contains if you are over 18. This age may vary depending on your country/region.
 
