@@ -15,7 +15,7 @@ In all cases make sure you follow the coding standards. If you are submitting ch
 # Coding standards
 Pay particular attention to indentation and line length
 
-http://google-styleguide.googlecode.com/svn/trunk/pyguide.html
+http://google.github.io/styleguide/pyguide.html
 
 # Release Instructions
 In the topmost directory of the repository run
