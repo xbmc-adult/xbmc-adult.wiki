@@ -2,7 +2,7 @@ XBMC / Kodi Add-ons for Adults. Includes adult movie scrapers!
 
 You may only view this repository and the add-ons it contains if you are over 18. This age may vary depending on your country/region.
 
-https://github.com/xbmc-adult/xbmc-adult/raw/ghmaster/repository.xbmc-adult/repository.xbmc-adult-1.0.1.zip
+https://github.com/xbmc-adult/xbmc-adult/raw/ghmaster/repository.xbmcadult/repository.xbmcadult-1.0.7.zip
 
 support available at http://forum.kodi.tv/showthread.php?tid=188733
 
